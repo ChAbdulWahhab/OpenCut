@@ -87,7 +87,7 @@ function ContentSection({
 			</SectionHeader>
 			<SectionContent>
 				<Textarea
-					placeholder="Name"
+					placeholder="Text content..."
 					value={content.displayValue}
 					className="min-h-20"
 					onFocus={content.onFocus}
